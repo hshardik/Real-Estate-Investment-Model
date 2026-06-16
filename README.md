@@ -177,6 +177,6 @@ The investment is most sensitive to exit cap rate and rent performance, while va
 
 ---
 
-## 12. Final Recommendation
+## 9. Final Recommendation
 
 Based on the current underwriting, SilverBrick Square presented as a stabilized, income-producing multifamily acquisition with moderate rent upside, strong occupancy, and attractive risk-adjusted returns. The investment is not dependent on aggressive repositioning or speculative rent growth; instead, it relies on disciplined operations, conservative financing, and long-term submarket stability.
